@@ -1,0 +1,8 @@
+{
+  "name": "SmartVote: Biometric Secure Voting System",
+  "description": "A high-security digital voting platform featuring dual-biometric authentication (Face & Iris recognition), encrypted vote casting, and real-time administrative monitoring.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
